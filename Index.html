@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mustakim | Network Support Engineer</title>
+
+    <meta name="description"
+          content="Professional portfolio of Mustakim, a Network Support Engineer specializing in ISP networking, MikroTik, GPON, EPON, OLT, VLAN, PPPoE and network troubleshooting.">
+
+    <meta name="keywords"
+          content="Network Support Engineer, ISP, MikroTik, GPON, EPON, OLT, VLAN, PPPoE, Networking, Bangladesh">
+
+    <meta name="author" content="Mustakim">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        :root {
+            --primary: #2563eb;
+            --secondary: #0ea5e9;
+            --dark: #0f172a;
+            --dark-light: #1e293b;
+            --text: #334155;
+            --light: #f8fafc;
+            --white: #ffffff;
+            --border: #e2e8f0;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: var(--light);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1150px;
+            margin: auto;
+        }
+
+        /* ================= NAVBAR ================= */
+
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(15, 23, 42, 0.96);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+        }
+
+        nav {
+            height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 800;
+            color: white;
+        }
+
+        .logo span {
+            color: #38bdf8;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 28px;
+        }
+
+        .nav-links a {
+            color: #cbd5e1;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #38bdf8;
+        }
+
+        .menu-btn {
+            display: none;
+            color: white;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        /* ================= HERO ================= */
+
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background:
+                linear-gradient(135deg, #0f172a 0%, #172554 55%, #075985 100%);
+            color: white;
+            padding-top: 70px;
+        }
+
+        .hero-content {
+            max-width: 800px;
+        }
+
+        .hero-small {
+            color: #38bdf8;
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        .hero h1 {
+            font-size: clamp(42px, 7vw, 72px);
+            line-height: 1.1;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 span {
+            color: #38bdf8;
+        }
+
+        .hero h2 {
+            font-size: clamp(22px, 4vw, 32px);
+            color: #cbd5e1;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            color: #cbd5e1;
+            max-width: 680px;
+            font-size: 17px;
+            margin-bottom: 30px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .btn-primary {
+            background: #2563eb;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #1d4ed8;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            border: 1px solid #64748b;
+            color: white;
+        }
+
+        .btn-outline:hover {
+            border-color: #38bdf8;
+            color: #38bdf8;
+        }
+
+        /* ================= SECTIONS ================= */
+
+        section {
+            padding: 90px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title h2 {
+            font-size: 36px;
+            color: var(--dark);
+            margin-bottom: 10px;
+        }
+
+        .section-title span {
+            color: var(--primary);
+        }
+
+        .section-title p {
+            color: #64748b;
+        }
+
+        /* ================= ABOUT ================= */
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.3fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .profile-card {
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 40px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+        }
+
+        .profile-icon {
+            width: 130px;
+            height: 130px;
+            margin: auto;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #2563eb, #0ea5e9);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 55px;
+            color: white;
+        }
+
+        .profile-card h3 {
+            margin-top: 20px;
+            font-size: 24px;
+            color: var(--dark);
+        }
+
+        .profile-card p {
+            color: #64748b;
+        }
+
+        .about-text h3 {
+            font-size: 28px;
+            color: var(--dark);
+            margin-bottom: 15px;
+        }
+
+        .about-text p {
+            margin-bottom: 15px;
+        }
+
+        .info-list {
+            margin-top: 20px;
+            display: grid;
+            gap: 10px;
+        }
+
+        .info-list strong {
+            color: var(--dark);
+        }
+
+        /* ================= SKILLS ================= */
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .skill-card {
+            background: white;
+            border: 1px solid var(--border);
+            padding: 28px 20px;
+            border-radius: 14px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 15px 30px rgba(15, 23, 42, 0.08);
+            border-color: #93c5fd;
+        }
+
+        .skill-icon {
+            font-size: 35px;
+            margin-bottom: 12px;
+        }
+
+        .skill-card h3 {
+            color: var(--dark);
+            font-size: 18px;
+        }
+
+        .skill-card p {
+            font-size: 14px;
+            color: #64748b;
+            margin-top: 5px;
+        }
+
+        /* ================= EXPERIENCE ================= */
+
+        .experience {
+            background: #f1f5f9;
+        }
+
+        .timeline {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        .timeline-item {
+            background: white;
+            padding: 30px;
+            border-radius: 14px;
+            margin-bottom: 25px;
+            border-left: 5px solid var(--primary);
+            box-shadow: 0 8px 25px rgba(15, 23, 42, 0.05);
+        }
+
+        .timeline-item h3 {
+            color: var(--dark);
+            font-size: 22px;
+        }
+
+        .timeline-item .company {
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        .timeline-item .date {
+            color: #64748b;
+            font-size: 14px;
+            margin: 5px 0 15px;
+        }
+
+        .timeline-item ul {
+            padding-left: 20px;
+        }
+
+        /* ================= PROJECTS ================= */
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .project-card {
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 15px;
+            overflow: hidden;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 15px 35px rgba(15, 23, 42, 0.1);
+        }
+
+        .project-top {
+            height: 130px;
+            background: linear-gradient(135deg, #1e3a8a, #0284c7);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 45px;
+        }
+
+        .project-body {
+            padding: 25px;
+        }
+
+        .project-body h3 {
+            color: var(--dark);
+            margin-bottom: 10px;
+        }
+
+        .project-body p {
+            color: #64748b;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 7px;
+        }
+
+        .tag {
+            background: #eff6ff;
+            color: #1d4ed8;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        /* ================= EDUCATION ================= */
+
+        .education-card {
+            max-width: 850px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid var(--border);
+        }
+
+        .education-card h3 {
+            color: var(--dark);
+            font-size: 22px;
+        }
+
+        .education-card .institution {
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        /* ================= CONTACT ================= */
+
+        .contact {
+            background: #0f172a;
+            color: white;
+        }
+
+        .contact .section-title h2 {
+            color: white;
+        }
+
+        .contact .section-title p {
+            color: #94a3b8;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .contact-card {
+            padding: 30px;
+            text-align: center;
+            border: 1px solid #334155;
+            border-radius: 14px;
+            transition: 0.3s;
+        }
+
+        .contact-card:hover {
+            border-color: #38bdf8;
+        }
+
+        .contact-card .icon {
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .contact-card h3 {
+            margin-bottom: 5px;
+        }
+
+        .contact-card p {
+            color: #94a3b8;
+            font-size: 14px;
+        }
+
+        /* ================= FOOTER ================= */
+
+        footer {
+            background: #020617;
+            color: #64748b;
+            text-align: center;
+            padding: 25px;
+            font-size: 14px;
+        }
+
+        /* ================= RESPONSIVE ================= */
+
+        @media (max-width: 900px) {
+
+            .skills-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .projects-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 700px) {
+
+            .menu-btn {
+                display: block;
+            }
+
+            .nav-links {
+                position: absolute;
+                top: 70px;
+                left: 0;
+                width: 100%;
+                background: #0f172a;
+                flex-direction: column;
+                text-align: center;
+                padding: 20px;
+                display: none;
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .skills-grid,
+            .projects-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            section {
+                padding: 70px 0;
+            }
+
+            .hero p {
+                font-size: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header>
+    <div class="container">
+        <nav>
+
+            <a href="#home" class="logo">
+                Mustakim<span>.</span>
+            </a>
+
+            <div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+    </div>
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero" id="home">
+
+    <div class="container">
+
+        <div class="hero-content">
+
+            <div class="hero-small">
+                Hello, I'm
+            </div>
+
+            <h1>
+                Mustakim <span>S.</span>
+            </h1>
+
+            <h2>
+                Network Support Engineer
+            </h2>
+
+            <p>
+                Network Support Engineer with hands-on experience in
+                ISP networking, network troubleshooting, MikroTik,
+                GPON/EPON, OLT, VLAN, PPPoE and customer connectivity
+                support.
+            </p>
+
+            <div class="buttons">
+
+                <a href="#contact" class="btn btn-primary">
+                    Contact Me
+                </a>
+
+                <a href="#projects" class="btn btn-outline">
+                    View Projects
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ABOUT ================= -->
+
+<section id="about">
+
+    <div class="container">
+
+        <div class="section-title">
+            <h2>About <span>Me</span></h2>
+            <p>Professional background and technical profile</p>
+        </div>
+
+        <div class="about-grid">
+
+            <div class="profile-card">
+
+                <div class="profile-icon">
+                    👨‍💻
+                </div>
+
+                <h3>Mustakim</h3>
+
+                <p>
+                    Network Support Engineer
+                </p>
+
+            </div>
+
+
+            <div class="about-text">
+
+                <h3>Network & ISP Support Professional</h3>
+
+                <p>
+                    I am a Computer Science student and Network Support
+                    Engineer with practical experience in ISP network
+                    operations and technical support.
+                </p>
+
+                <p>
+                    My technical interests include network monitoring,
+                    troubleshooting, routing, switching, MikroTik,
+                    GPON/EPON technologies and customer connectivity.
+                </p>
+
+                <div class="info-list">
+
+                    <div>
+                        <strong>Profession:</strong>
+                        Network Support Engineer
+                    </div>
+
+                    <div>
+                        <strong>Industry:</strong>
+                        ISP & Networking
+                    </div>
+
+                    <div>
+                        <strong>Focus:</strong>
+                        Network Operations & Troubleshooting
+                    </div>
+
+                    <div>
+                        <strong>Location:</strong>
+                        Bangladesh
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SKILLS ================= -->
+
+<section id="skills">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>Technical <span>Skills</span></h2>
+
+            <p>
+                Technologies and areas I work with
+            </p>
+
+        </div>
+
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <div class="skill-icon">🌐</div>
+                <h3>Networking</h3>
+                <p>TCP/IP, Routing, Switching, DNS, DHCP</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">📡</div>
+                <h3>MikroTik</h3>
+                <p>PPPoE, NAT, Routing, Firewall, Queue</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">🔌</div>
+                <h3>GPON / EPON</h3>
+                <p>ONU, OLT, VLAN and subscriber management</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">🖧</div>
+                <h3>VLAN</h3>
+                <p>802.1Q, VLAN tagging and network segmentation</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">🔧</div>
+                <h3>Troubleshooting</h3>
+                <p>Latency, packet loss, connectivity and routing</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">📊</div>
+                <h3>Monitoring</h3>
+                <p>Network monitoring and incident analysis</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">🐧</div>
+                <h3>Linux</h3>
+                <p>Basic Linux administration and networking tools</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">💻</div>
+                <h3>IT Support</h3>
+                <p>Technical support and customer troubleshooting</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= EXPERIENCE ================= -->
+
+<section class="experience" id="experience">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>Work <span>Experience</span></h2>
+
+            <p>
+                Professional experience in ISP networking
+            </p>
+
+        </div>
+
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+
+                <h3>Network Support Engineer</h3>
+
+                <div class="company">
+                    Sam Online
+                </div>
+
+                <div class="date">
+                    ISP Network Operations
+                </div>
+
+                <ul>
+
+                    <li>
+                        Provide technical support for broadband
+                        and customer connectivity issues.
+                    </li>
+
+                    <li>
+                        Troubleshoot PPPoE, DNS, routing,
+                        latency and packet-loss related issues.
+                    </li>
+
+                    <li>
+                        Work with MikroTik routers and
+                        GPON/EPON infrastructure.
+                    </li>
+
+                    <li>
+                        Monitor network performance and
+                        investigate service interruptions.
+                    </li>
+
+                    <li>
+                        Coordinate with field teams and
+                        technical departments for issue resolution.
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PROJECTS ================= -->
+
+<section id="projects">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>Featured <span>Projects</span></h2>
+
+            <p>
+                Selected academic and technical projects
+            </p>
+
+        </div>
+
+
+        <div class="projects-grid">
+
+
+            <div class="project-card">
+
+                <div class=
